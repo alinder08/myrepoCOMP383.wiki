@@ -18,6 +18,8 @@ https://github.com/WheelerLab/GWAS_QC/tree/master/review_articles
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950838/
 
+https://pypi.python.org/pypi/pysnptools/0.3.12
+
 **QC of Sample:**
 
 Check Gender
