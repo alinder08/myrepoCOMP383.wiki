@@ -2,7 +2,9 @@ Welcome to the GWAS wiki!
 
 **Input:**
 
-PLINK files in .bed/.fam/.bim format
+.bed/.fam/.bim files to input into PLINK
+
+.genome file to output into R Studio
 
 **Output:**
 
@@ -10,7 +12,7 @@ IBD relatedness estimates
 
 IBD plots
 
-filtered results without related individuals (with PCA)
+commands for how to filter results without related individuals
 
 **Articles:**
 
@@ -18,7 +20,11 @@ https://github.com/WheelerLab/GWAS_QC/tree/master/review_articles
 
 https://www.ncbi.nlm.nih.gov/pmc/articles/PMC1950838/
 
-https://pypi.python.org/pypi/pysnptools/0.3.12
+Laurie, Cathy C. et al. “Quality Control and Quality Assurance in Genotypic Data for Genome-Wide Association Studies.” Genetic epidemiology 34.6 (2010): 591–602. PMC. Web. 15 Mar. 2018.
+
+Ellingson, Sally R., and David W. Fardo. “Automated Quality Control for Genome Wide Association Studies.” F1000Research 5 (2016): 1889. PMC. Web. 15 Mar. 2018.
+
+Browning, Sharon R. “Estimation of Pairwise Identity by Descent From Dense Genetic Marker Data in a Population Sample of Haplotypes.” Genetics, Genetics, 1 Apr. 2008.
 
 **QC of Sample:**
 
