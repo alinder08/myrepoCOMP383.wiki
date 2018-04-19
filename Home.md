@@ -59,3 +59,5 @@ set minor allele frequency
 | April 9 (progress presentation April 12)|Compare manual process to python wrapping|Compare manual process to python wrapping|Begin Working on Final Presentation|
 | April 16 (repo check #4 April 19)|Final Presentation/Documentation|Final Presentation/Documentation|Final Presentation/Documentation|
 | April 23      |Final Presetations |Final Presetations|Final Presetations|
+
+**Update on 04/19/18: Although the schedule was not followed accurately on time, all task were completed. The pipeline has been complete and everything has been wrapped up in Python. We are currently working on finalizing edits with the application note and are working on the final presentation. This should all be done by next week. 
